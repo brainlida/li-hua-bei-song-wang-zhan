@@ -338,13 +338,13 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
 <div class="wrap">
 <header>
   <h1>理化<span class="hl">背誦</span>練習</h1>
-  <p class="sub">第三次段考預估範圍：第 5 章「溫度與熱」＋第 6 章「元素與週期表」（請以老師／學校公告為準）。先看總表速查與各主題整理，再用閃卡、測驗和試題驗收。</p>
+  <p class="sub">第三次段考預估範圍：第 5 章「溫度與熱」＋第 6 章「元素與週期表」（請以老師／學校公告為準）。先看光學、元素週期表與各主題整理，再用閃卡、測驗和試題驗收。</p>
   <div class="scope"><span>光學：透鏡·面鏡·三原色·折射</span><span>四大族整條必背</span><span>元素 1–20＋常見金屬</span><span>離子價數</span><span>化合物</span><span>觀念公式：比熱與溫標</span><span>化學反應式 45 個＋平衡教學</span><span>酸鹼鹽</span><span>段考·考古題 240 題：第 1–6 章選範圍</span></div>
 </header>
 
 <nav class="tabs" role="tablist" aria-label="練習模式">
-  <button role="tab" aria-selected="true" data-tab="ref">總表速查</button>
-  <button role="tab" aria-selected="false" data-tab="optics">光學</button>
+  <button role="tab" aria-selected="true" data-tab="optics">光學</button>
+  <button role="tab" aria-selected="false" data-tab="ref">元素週期表</button>
   <button role="tab" aria-selected="false" data-tab="fam">四大族</button>
   <button role="tab" aria-selected="false" data-tab="element">元素1–20+常見</button>
   <button role="tab" aria-selected="false" data-tab="ion">離子價數</button>
@@ -363,26 +363,8 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
 
 
 
-<!-- REFERENCE -->
-<section class="panel active" id="panel-ref">
-  <h2>元素週期表（必背元素全顯示）</h2>
-  <p class="note">一張圖看全部必背：原子序 1–20、四大族整條成員（到 Fr、Ra 為止），加上常見金屬 W 鎢、Hg 汞、Au 金、Cu 銅、Ag 銀、Pt 鉑、Cr 鉻、Fe 鐵、Co 鈷、Ni 鎳、Zn 鋅，都放在週期表的正確位置。直行是「族」，橫列是「週期」（1–7）；空格是本次不用背的元素。點任一格看說明。</p>
-  <div class="ptable" id="ptable"></div>
-  <div class="eldetail" id="elDetail">點任一格看說明 — 例如點 Na，看它屬於哪一族。</div>
-  <div class="legend">
-    <span><i style="background:var(--red)"></i>鹼金屬（1A 族）</span>
-    <span><i style="background:var(--amber)"></i>鹼土金屬（2A 族）</span>
-    <span><i style="background:var(--teal)"></i>非金屬</span>
-    <span><i style="background:#c05a8a"></i>類金屬</span>
-    <span><i style="background:#8a6d3b"></i>常見金屬（W、Hg、Au、Cu、Ag、Pt、Cr、Fe、Co、Ni、Zn）</span>
-    <span><i style="background:#7b4fd0"></i>鹵素（7A 族）</span>
-    <span><i style="background:#2a7fd4"></i>鈍氣（8A 族）</span>
-  </div>
-  <p class="note">常見金屬唸法：Cr 鉻、Fe 鐵、Co 鈷、Ni 鎳、Cu 銅、Zn 鋅（第 4 週期）；Ag 銀（第 5 週期）；W 鎢、Pt 鉑、Au 金、Hg 汞（第 6 週期）。注意英文名不照符號唸：Fe = Iron、Cu = Copper、Ag = Silver、Au = Gold、Hg = Mercury、W = Tungsten。</p>
-</section>
-
 <!-- OPTICS -->
-<section class="panel" id="panel-optics">
+<section class="panel active" id="panel-optics">
   <h2>透鏡·面鏡模擬 — 拖「物」看成像</h2>
   <p class="note">實線交點＝實像；虛線延長交點＝虛像。</p>
   <div class="simtypes" id="simTypes"></div>
@@ -485,6 +467,24 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
   <p class="note">背完去閃卡選「光學」那副驗收。</p>
 </section>
 
+<!-- REFERENCE -->
+<section class="panel" id="panel-ref">
+  <h2>元素週期表（必背元素全顯示）</h2>
+  <p class="note">一張圖看全部必背：原子序 1–20、四大族整條成員（到 Fr、Ra 為止），加上常見金屬 W 鎢、Hg 汞、Au 金、Cu 銅、Ag 銀、Pt 鉑、Cr 鉻、Fe 鐵、Co 鈷、Ni 鎳、Zn 鋅，都放在週期表的正確位置。直行是「族」，橫列是「週期」（1–7）；空格是本次不用背的元素。點任一格看說明。</p>
+  <div class="ptable" id="ptable"></div>
+  <div class="eldetail" id="elDetail">點任一格看說明 — 例如點 Na，看它屬於哪一族。</div>
+  <div class="legend">
+    <span><i style="background:var(--red)"></i>鹼金屬（1A 族）</span>
+    <span><i style="background:var(--amber)"></i>鹼土金屬（2A 族）</span>
+    <span><i style="background:var(--teal)"></i>非金屬</span>
+    <span><i style="background:#c05a8a"></i>類金屬</span>
+    <span><i style="background:#8a6d3b"></i>常見金屬（W、Hg、Au、Cu、Ag、Pt、Cr、Fe、Co、Ni、Zn）</span>
+    <span><i style="background:#7b4fd0"></i>鹵素（7A 族）</span>
+    <span><i style="background:#2a7fd4"></i>鈍氣（8A 族）</span>
+  </div>
+  <p class="note">常見金屬唸法：Cr 鉻、Fe 鐵、Co 鈷、Ni 鎳、Cu 銅、Zn 鋅（第 4 週期）；Ag 銀（第 5 週期）；W 鎢、Pt 鉑、Au 金、Hg 汞（第 6 週期）。注意英文名不照符號唸：Fe = Iron、Cu = Copper、Ag = Silver、Au = Gold、Hg = Mercury、W = Tungsten。</p>
+</section>
+
 <!-- 四大族 -->
 <section class="panel" id="panel-fam">
   <h2>四大族 — 整條必背</h2>
@@ -508,7 +508,7 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
 <!-- 元素 -->
 <section class="panel" id="panel-element">
   <h2>元素 1–20＋常見金屬</h2>
-  <p class="note">原子序 1–20 全部必背，再加常見金屬 W 鎢、Hg 汞、Au 金、Cu 銅、Ag 銀、Pt 鉑、Cr 鉻、Fe 鐵、Co 鈷、Ni 鎳、Zn 鋅。注意英文名不照符號唸：Fe = Iron、Cu = Copper、Ag = Silver、Au = Gold、Hg = Mercury、W = Tungsten。位置關係看「總表速查」的週期表。</p>
+  <p class="note">原子序 1–20 全部必背，再加常見金屬 W 鎢、Hg 汞、Au 金、Cu 銅、Ag 銀、Pt 鉑、Cr 鉻、Fe 鐵、Co 鈷、Ni 鎳、Zn 鋅。注意英文名不照符號唸：Fe = Iron、Cu = Copper、Ag = Silver、Au = Gold、Hg = Mercury、W = Tungsten。位置關係看「元素週期表」分頁。</p>
   <div class="grid2" id="elementTables"></div>
 </section>
 
